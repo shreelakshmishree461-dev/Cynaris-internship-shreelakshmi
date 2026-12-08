@@ -33,3 +33,15 @@ The HTML document was checked using the W3C Markup Validation Service and passed
 1. Open the project folder in VS Code.
 2. Open `index.html`.
 3. Run it using a browser or the Live Server extension.
+
+## Cynaris Internship Submission
+
+- Learning Path: Week 1, Day 1
+- Task: HTML5 Structure & Semantics
+- Branch: feat/cynaris-html5-pr-shreelakshmi
+- Validation: Passed W3C HTML Validator with 0 errors and warnings.
+
+### Deliverables
+
+- [HTML5 Page](index.html)
+- [W3C Validation Screenshot](validation-screenshot.png)
