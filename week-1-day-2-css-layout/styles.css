@@ -99,3 +99,125 @@ body {
 .hero-button:hover {
   background-color: var(--primary-color);
 }
+
+/* Services Section */
+.services-section {
+  padding: 70px 0;
+  text-align: center;
+}
+
+.services-section h2,
+.about-section h2 {
+  color: var(--primary-color);
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-description {
+  margin-bottom: 35px;
+  color: #666666;
+}
+
+/* Three Column CSS Grid */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* Service Cards */
+.service-card {
+  background-color: var(--white-color);
+  padding: 35px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.service-card h3 {
+  color: var(--primary-color);
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+/* Card Hover Effects */
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.15);
+}
+
+/* About Section */
+.about-section {
+  padding: 60px 20px;
+  background-color: #e8efff;
+  text-align: center;
+}
+
+.about-section p {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+  text-align: center;
+  padding: 22px 15px;
+}
+
+/* Tablet Responsive Layout */
+@media (max-width: 768px) {
+  .navigation {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navigation-menu {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .hero-content h1 {
+    font-size: 34px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 500px) {
+  .navigation-menu {
+    gap: 12px;
+  }
+
+  .navigation-menu a {
+    font-size: 14px;
+  }
+
+  .hero-section {
+    padding: 60px 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-section h2,
+  .about-section h2 {
+    font-size: 26px;
+  }
+}
