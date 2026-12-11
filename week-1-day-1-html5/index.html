@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First HTML5 Page</title>
+    <meta
+      name="description"
+      content="My first HTML5 semantic webpage for Cynaris internship."
+    />
+  </head>
+  <body>
+    <header>
+      <h1>My Learning Portfolio</h1>
+      <p>Welcome to my HTML5 webpage!</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#learning">Learning</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="home">
+      <article>
+        <h2>Welcome</h2>
+        <p>
+          I am learning HTML5 as part of my Full Stack Development internship.
+        </p>
+      </article>
+
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>I am a BCA student interested in web development.</p>
+      </section>
+
+      <section id="learning" aria-labelledby="learning-heading">
+        <h2 id="learning-heading">My Learning Topics</h2>
+        <ul>
+          <li>HTML5</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>React.js</li>
+        </ul>
+      </section>
+
+      <aside aria-label="Learning tip">
+        <h2>Learning Tip</h2>
+        <p>Practise coding every day to improve your skills.</p>
+      </aside>
+    </main>
+
+    <footer id="contact">
+      <p>&copy; 2026 My Learning Portfolio.</p>
+    </footer>
+  </body>
+</html>
