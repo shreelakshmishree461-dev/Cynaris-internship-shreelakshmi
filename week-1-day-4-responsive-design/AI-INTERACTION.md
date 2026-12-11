@@ -75,3 +75,34 @@ I learned about entry-level career opportunities in front-end development and th
 **Connection to My Project:**
 
 I used HTML5, CSS3, Flexbox, Grid and media queries to build and test my TechSpace responsive website.
+
+## 3. CIA Code Review
+
+**Prompt:**
+
+Please review my Week 1 Day 4 TechSpace responsive website. It uses HTML5, CSS3, Flexbox, CSS Grid and mobile-first media queries. Evaluate responsive design, accessibility, HTML structure, CSS quality and coding standards.
+
+**Review Type:**
+
+Description-based review. Actual source code was not submitted to CIA.
+
+**Key Feedback from CIA:**
+
+1. Mobile-first design is a good modern development approach.
+2. 768px and 1200px are useful responsive breakpoints.
+3. Test additional screen sizes such as 375px.
+4. Use CSS `clamp()` for fluid typography.
+5. Consider intrinsic layouts using Flexbox wrapping.
+6. Test on an actual mobile device when possible.
+7. Follow semantic HTML5 and accessibility practices.
+
+**Improvements to Consider:**
+
+- Test the website at 375px.
+- Explore fluid typography using `clamp()`.
+- Check keyboard navigation and accessibility.
+- Test responsive behaviour on different devices.
+
+**What I Learned:**
+
+I learned that responsive design involves more than fixed breakpoints. Fluid typography, flexible layouts and accessibility also improve the user experience.
