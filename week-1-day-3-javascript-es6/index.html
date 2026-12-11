@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Interactive Student Dashboard demonstrating JavaScript ES6+ features."
+    />
+    <title>Student Dashboard | Cynaris Day 3</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1>Student Dashboard</h1>
+      <p>JavaScript ES6+ Interactive Learning Project</p>
+    </header>
+
+    <main class="container">
+      <section class="welcome-section">
+        <h2>Welcome to Student Hub!</h2>
+        <p>Explore student performance using modern JavaScript.</p>
+      </section>
+
+      <section class="stats-section" aria-label="Student statistics">
+        <article class="stat-card">
+          <h3>Total Students</h3>
+          <p id="total-students">0</p>
+        </article>
+
+        <article class="stat-card">
+          <h3>Average Marks</h3>
+          <p id="average-marks">0</p>
+        </article>
+
+        <article class="stat-card">
+          <h3>Passed Students</h3>
+          <p id="passed-students">0</p>
+        </article>
+      </section>
+
+      <section class="student-section">
+        <h2>Student Records</h2>
+
+        <label for="search-input">Search students</label>
+        <input
+          type="search"
+          id="search-input"
+          placeholder="Enter student name..."
+        />
+
+        <label for="filter-select">Filter by result</label>
+        <select id="filter-select">
+          <option value="all">All Students</option>
+          <option value="passed">Passed</option>
+          <option value="failed">Failed</option>
+        </select>
+
+        <div id="student-list" class="student-grid" aria-live="polite"></div>
+        <p id="empty-message" hidden>No students found.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Created for Cynaris Internship | Week 1 - Day 3</p>
+    </footer>
+  </body>
+</html>
