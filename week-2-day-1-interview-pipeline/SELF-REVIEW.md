@@ -21,7 +21,13 @@
 - [x] Dashboard count API tested.
 - [x] Dashboard API response verified using curl.
 - [x] Pipeline-stage badge visually verified in the Job Applicant list.
-
+- [x] Empty applicant ID validation tested.
+- [x] Nonexistent applicant ID validation tested.
+- [x] Database value verified after successful update.
+- [x] Database value remained unchanged after invalid update.
+- [x] Dashboard returned all six pipeline stages.
+- [x] Today's date range independently verified.
+- [x] Confirmed zero applicants were created today.
 ## Documentation
 - [x] README added.
 - [x] AI interaction log added.
