@@ -1,6 +1,5 @@
 import frappe
 from frappe import _
-from frappe.model.document import Document
 
 
 PIPELINE_STAGES = [
@@ -43,14 +42,25 @@ def get_pipeline_stage_counts():
     """Return today's Job Applicant count for each pipeline stage."""
     today = frappe.utils.today()
 
-    return frappe.db.sql(
+    counts = frappe.db.sql(
         """
         SELECT pipeline_stage, COUNT(name) AS total
         FROM `tabJob Applicant`
         WHERE creation BETWEEN %s AND %s
         GROUP BY pipeline_stage
-        ORDER BY pipeline_stage
         """,
         (f"{today} 00:00:00", f"{today} 23:59:59"),
         as_dict=True,
     )
+
+    count_by_stage = {
+        row.pipeline_stage: row.total for row in counts
+    }
+
+    return [
+        {
+            "pipeline_stage": stage,
+            "total": count_by_stage.get(stage, 0),
+        }
+        for stage in PIPELINE_STAGES
+    ]
