@@ -288,3 +288,13 @@ fixtures = [
         ]
     }
 ]
+
+# Include custom JavaScript in the Job Applicant list view
+doctype_list_js = {
+    "Job Applicant": "public/js/job_applicant_list.js"
+}
+
+# Include custom CSS across the Frappe Desk
+app_include_css = [
+    "/assets/interview_pipeline/css/interview_pipeline.css"
+]

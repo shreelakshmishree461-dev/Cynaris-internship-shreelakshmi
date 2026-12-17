@@ -1,0 +1,38 @@
+/* Interview Pipeline — Job Applicant status indicators */
+
+.list-row .indicator-pill {
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 3px 10px;
+}
+
+/* Screening */
+.list-row .indicator-pill.orange {
+    background-color: #fff0d9;
+    color: #9a5700;
+}
+
+/* Technical rounds */
+.list-row .indicator-pill.blue {
+    background-color: #e3efff;
+    color: #1558a6;
+}
+
+/* HR Round */
+.list-row .indicator-pill.purple {
+    background-color: #f0e6ff;
+    color: #7137a8;
+}
+
+/* Offered */
+.list-row .indicator-pill.green {
+    background-color: #e0f5e8;
+    color: #18733c;
+}
+
+/* Rejected */
+.list-row .indicator-pill.red {
+    background-color: #ffe5e5;
+    color: #b42318;
+}
+
