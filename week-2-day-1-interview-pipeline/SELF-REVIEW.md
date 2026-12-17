@@ -3,13 +3,15 @@
 ## Implementation
 - [x] Created custom Frappe app: interview_pipeline.
 - [x] Added Pipeline Stage Custom Field to Job Applicant.
+- [x] Added Pipeline Stage Custom Field to Interview.
 - [x] Configured all six pipeline stages.
+- [x] Set Screening as the default pipeline stage.
 - [x] Implemented update_pipeline_stage API.
 - [x] Validated applicant ID, stage, and applicant existence.
 - [x] Implemented today's applicant stage-count query.
 - [x] Added Job Applicant list-stage indicators using Frappe's native list indicator API.
 - [x] Added CSS styling for pipeline-stage indicators.
-- [x] Configured the Custom Field fixture.
+- [x] Configured the Custom Field fixture for both DocTypes.
 - [x] Registered JavaScript and CSS assets in hooks.py.
 - [x] Built app assets.
 
@@ -28,20 +30,26 @@
 - [x] Dashboard returned all six pipeline stages.
 - [x] Today's date range independently verified.
 - [x] Confirmed zero applicants were created today.
+- [x] Interview field metadata and six options verified.
+- [x] Interview form displayed the Pipeline Stage field.
+- [x] Interview HR-INT-2026-0001 saved successfully as a draft.
+- [x] Verified saved Interview Pipeline Stage value is Screening.
+
 ## Documentation
-- [x] README added.
+- [x] README added and updated.
 - [x] AI interaction log added.
-- [x] Self-review checklist added.
+- [x] Self-review checklist added and updated.
 
 ## Requirement Interpretation and Outstanding Items
 
-- The assignment's first task mentions adding the pipeline_stage field to the Interview doctype. The current implementation instead stores pipeline_stage on Job Applicant because the update API, list view, and dashboard requirements are applicant-based.
-- The existing Interview doctype retains its separate Interview status field. A pipeline_stage field has not been added to Interview.
-- The Job Applicant list uses Frappe's native JavaScript get_indicator API with custom CSS. The specifically mentioned Jinja template override has not been implemented.
-- These two differences should be confirmed with the mentor before treating every literal assignment requirement as complete.
+- Pipeline Stage is implemented on both Interview and Job Applicant.
+- The Job Applicant field supports the applicant update API, list indicators, and daily dashboard counts.
+- The Interview field supports pipeline-stage tracking on Interview records.
+- The Job Applicant list uses Frappe's native JavaScript get_indicator API with custom CSS.
+- The assignment specifically mentions a Jinja template override. That explicit override has not been implemented and remains outstanding.
 
 ## Final Review
 
-The applicant-level pipeline field, stage-update API, daily stage-count API, list indicators, and CSS styling have been implemented and tested in the local Frappe site.
+The Interview and Job Applicant custom fields, applicant stage-update API, daily stage-count API, list indicators, CSS styling, and database verification have been implemented and tested in the local Frappe site.
 
-The Interview doctype field and Jinja template override requirements remain outstanding or require mentor clarification.
+The explicit Jinja template override remains outstanding. The implementation should not be considered complete against every literal assignment requirement until this is addressed.

@@ -283,12 +283,11 @@ fixtures = [
     {
         "dt": "Custom Field",
         "filters": [
-            ["dt", "=", "Job Applicant"],
+            ["dt", "in", ["Job Applicant", "Interview"]],
             ["fieldname", "=", "pipeline_stage"]
         ]
     }
 ]
-
 # Include custom JavaScript in the Job Applicant list view
 doctype_list_js = {
     "Job Applicant": "public/js/job_applicant_list.js"
