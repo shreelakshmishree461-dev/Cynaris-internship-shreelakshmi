@@ -46,7 +46,7 @@
 - The Job Applicant field supports the applicant update API, list indicators, and daily dashboard counts.
 - The Interview field supports pipeline-stage tracking on Interview records.
 - The Job Applicant list uses Frappe's native JavaScript get_indicator API with custom CSS.
-- The assignment specifically mentions a Jinja template override. That explicit override has not been implemented and remains outstanding.
+
 - Added a separate Jinja website page at `/interview_pipeline`.
 - Added a reusable Jinja include for colored pipeline-stage badges.
 - Verified that the website page renders applicant details and the correct stage badge.
@@ -54,6 +54,8 @@
 - The explicit Jinja override of the standard Desk list remains outstanding pending mentor clarification.
 ## Final Review
 
-The Interview and Job Applicant custom fields, applicant stage-update API, daily stage-count API, list indicators, CSS styling, and database verification have been implemented and tested in the local Frappe site.
+The Interview and Job Applicant custom fields, applicant stage-update API, daily stage-count API, native Desk list indicators, CSS styling, and database verification have been implemented and tested locally.
 
-The explicit Jinja template override remains outstanding. The implementation should not be considered complete against every literal assignment requirement until this is addressed.
+A separate Jinja website page at `/interview_pipeline` has also been implemented and visually verified with colored pipeline-stage badges.
+
+The explicit Jinja template override of the standard Frappe Desk Job Applicant list remains outstanding pending mentor clarification. Therefore, the implementation should not be considered complete against every literal assignment requirement until this is addressed.
