@@ -2,6 +2,16 @@ import frappe
 from frappe import _
 
 
+PIPELINE_STAGES = [
+    "Screening",
+    "Technical Round 1",
+    "Technical Round 2",
+    "HR Round",
+    "Offered",
+    "Rejected",
+]
+
+
 def get_context(context):
     context.no_cache = 1
 
@@ -11,7 +21,7 @@ def get_context(context):
 
     context.title = _("Interview Pipeline")
 
-    context.applicants = frappe.get_list(
+    applicants = frappe.get_list(
         "Job Applicant",
         fields=[
             "name",
@@ -22,3 +32,18 @@ def get_context(context):
         order_by="modified desc",
         page_length=100,
     )
+
+    context.pipeline_columns = []
+
+    for stage in PIPELINE_STAGES:
+        stage_applicants = [
+            applicant
+            for applicant in applicants
+            if applicant.pipeline_stage == stage
+        ]
+
+        context.pipeline_columns.append({
+            "stage": stage,
+            "applicants": stage_applicants,
+            "count": len(stage_applicants),
+        })

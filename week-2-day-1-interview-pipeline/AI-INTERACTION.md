@@ -30,3 +30,23 @@ Used a parameterized SQL query with GROUP BY and COUNT to calculate today's stag
 - Tested invalid stage rejection.
 - Tested dashboard count API.
 - Verified the API response in the browser.
+
+## Interaction 3 — Website Kanban Board Implementation
+
+**Prompt:** Review and improve the Jinja website page for the Interview Pipeline.
+
+**Review findings:**
+- Applicants should be grouped under their respective pipeline stages.
+- All six pipeline stages should be visible.
+- Each stage should display its applicant count.
+- Applicant cards should display the applicant name, job title, and stage badge.
+- The board should support horizontal scrolling on smaller screens.
+
+**Changes made:**
+Updated the website Python context to group applicants into six pipeline columns. Updated the Jinja template to render the Kanban board and applicant cards. Added CSS styling for the columns, counts, cards, and responsive layout.
+
+**Testing:**
+- Verified all six pipeline columns.
+- Verified applicant placement after stage updates.
+- Tested all six badge colors.
+- Verified the website page locally at `/interview_pipeline`.

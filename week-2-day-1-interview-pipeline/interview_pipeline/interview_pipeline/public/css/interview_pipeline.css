@@ -36,6 +36,7 @@
     color: #b42318;
 }
 
+
 /* Jinja-rendered Interview Pipeline badges */
 .pipeline-stage-badge {
     display: inline-block;
@@ -73,4 +74,108 @@
 .pipeline-gray {
     background-color: #eeeeee;
     color: #555555;
+}
+
+/* Website Interview Pipeline Kanban board */
+
+.interview-pipeline-page {
+    padding-top: 25px;
+    padding-bottom: 40px;
+}
+
+.pipeline-heading {
+    margin-bottom: 25px;
+}
+
+.pipeline-heading h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.pipeline-heading p {
+    color: #777;
+}
+
+.pipeline-board {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(220px, 1fr));
+    gap: 16px;
+    overflow-x: auto;
+    padding-bottom: 15px;
+    align-items: start;
+}
+
+.pipeline-column {
+    min-width: 220px;
+    background: #f5f6f8;
+    border: 1px solid #e2e5e9;
+    border-radius: 10px;
+    padding: 12px;
+    min-height: 250px;
+}
+
+.pipeline-column-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dfe3e8;
+}
+
+.pipeline-column-header h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pipeline-count {
+    background: #e3e7ed;
+    color: #333;
+    border-radius: 20px;
+    min-width: 25px;
+    padding: 3px 8px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.pipeline-applicant-card {
+    background: #fff;
+    border: 1px solid #e1e4e8;
+    border-radius: 8px;
+    padding: 13px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.pipeline-applicant-card h4 {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    overflow-wrap: anywhere;
+}
+
+.pipeline-job-title {
+    color: #777;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.pipeline-card-stage {
+    margin-top: 8px;
+}
+
+.pipeline-empty {
+    color: #888;
+    font-size: 12px;
+    text-align: center;
+    padding: 20px 5px;
+}
+
+@media (max-width: 767px) {
+    .pipeline-board {
+        grid-template-columns: repeat(6, minmax(220px, 1fr));
+    }
 }

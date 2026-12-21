@@ -45,17 +45,27 @@
 - Pipeline Stage is implemented on both Interview and Job Applicant.
 - The Job Applicant field supports the applicant update API, list indicators, and daily dashboard counts.
 - The Interview field supports pipeline-stage tracking on Interview records.
-- The Job Applicant list uses Frappe's native JavaScript get_indicator API with custom CSS.
+- The Job Applicant Desk list uses Frappe's native JavaScript get_indicator API with custom CSS.
 
-- Added a separate Jinja website page at `/interview_pipeline`.
-- Added a reusable Jinja include for colored pipeline-stage badges.
-- Verified that the website page renders applicant details and the correct stage badge.
-- This website page is separate from the standard Frappe Desk Job Applicant list.
-- The explicit Jinja override of the standard Desk list remains outstanding pending mentor clarification.
+### Website Interview Pipeline
+
+- [x] Added a separate Jinja website page at `/interview_pipeline`.
+- [x] Added a reusable Jinja include for colored pipeline-stage badges.
+- [x] Built a six-column Kanban board for all pipeline stages.
+- [x] Displayed applicant cards under their corresponding stages.
+- [x] Displayed applicant counts in each stage column.
+- [x] Added responsive horizontal scrolling for the board.
+- [x] Verified applicant stage placement and badge colors.
+- [x] Tested all six pipeline-stage colors using the stage-update API.
+
+The website Kanban board is a separate custom website route. It is not an override of the standard Frappe Desk Job Applicant list.
+
+The explicit Jinja template override of the standard Desk list remains outstanding pending mentor clarification.
+
 ## Final Review
 
 The Interview and Job Applicant custom fields, applicant stage-update API, daily stage-count API, native Desk list indicators, CSS styling, and database verification have been implemented and tested locally.
 
-A separate Jinja website page at `/interview_pipeline` has also been implemented and visually verified with colored pipeline-stage badges.
+A separate Jinja website page at `/interview_pipeline` has also been implemented as a six-column Kanban board. It displays applicants under their respective pipeline stages, stage counts, and colored badges. All six badge colors and stage placements have been tested locally.
 
 The explicit Jinja template override of the standard Frappe Desk Job Applicant list remains outstanding pending mentor clarification. Therefore, the implementation should not be considered complete against every literal assignment requirement until this is addressed.
