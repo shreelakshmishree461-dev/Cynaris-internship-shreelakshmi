@@ -1,0 +1,18 @@
+{% set stage_colors = {
+    "Screening": "orange",
+    "Technical Round 1": "blue",
+    "Technical Round 2": "blue",
+    "HR Round": "purple",
+    "Offered": "green",
+    "Rejected": "red"
+} %}
+
+{% if doc.pipeline_stage %}
+    <span class="pipeline-stage-badge pipeline-{{ stage_colors.get(doc.pipeline_stage, 'gray') }}">
+        {{ doc.pipeline_stage | e }}
+    </span>
+{% else %}
+    <span class="pipeline-stage-badge pipeline-gray">
+        Not Set
+    </span>
+{% endif %}
