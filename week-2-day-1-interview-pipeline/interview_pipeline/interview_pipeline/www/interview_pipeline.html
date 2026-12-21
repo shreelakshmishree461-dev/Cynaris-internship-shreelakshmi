@@ -1,0 +1,39 @@
+{% extends "templates/web.html" %}
+
+{% block page_content %}
+
+<div class="container interview-pipeline-page">
+    <h1>Interview Pipeline</h1>
+
+    <p>Track applicants through each recruitment stage.</p>
+
+    {% if applicants %}
+        <div class="table-responsive">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Applicant Name</th>
+                        <th>Job Title</th>
+                        <th>Pipeline Stage</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    {% for doc in applicants %}
+                        <tr>
+                            <td>{{ (doc.applicant_name or doc.name) | e }}</td>
+                            <td>{{ (doc.job_title or "Not specified") | e }}</td>
+                            <td>
+                                {% include "templates/includes/job_applicant_pipeline_badge.html" %}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <p>No applicants are available to display.</p>
+    {% endif %}
+</div>
+
+{% endblock %}
